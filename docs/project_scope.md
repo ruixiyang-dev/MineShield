@@ -1,1 +1,1 @@
-
+A mining-focused cybersecurity intelligence and risk analytics platform that detects suspicious activities across simulated IT/OT environments, evaluates security risks, and provides actionable insights through data analytics and visualisation.
